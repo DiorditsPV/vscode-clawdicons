@@ -1,0 +1,5 @@
+.gitignore
+test/**
+tools/**
+*.vsix
+.claude/**

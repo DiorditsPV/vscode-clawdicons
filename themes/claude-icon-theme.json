@@ -1,0 +1,186 @@
+{
+ "iconDefinitions": {
+  "claude-folder": {
+   "iconPath": "../icons/folder-claude.svg"
+  },
+  "claude-folder-open": {
+   "iconPath": "../icons/folder-claude-open.svg"
+  },
+  "claude-folder-skills": {
+   "iconPath": "../icons/folder-claude-skills.svg"
+  },
+  "claude-folder-skills-open": {
+   "iconPath": "../icons/folder-claude-skills-open.svg"
+  },
+  "claude-folder-agents": {
+   "iconPath": "../icons/folder-claude-agents.svg"
+  },
+  "claude-folder-agents-open": {
+   "iconPath": "../icons/folder-claude-agents-open.svg"
+  },
+  "claude-folder-commands": {
+   "iconPath": "../icons/folder-claude-commands.svg"
+  },
+  "claude-folder-commands-open": {
+   "iconPath": "../icons/folder-claude-commands-open.svg"
+  },
+  "claude-folder-hooks": {
+   "iconPath": "../icons/folder-claude-hooks.svg"
+  },
+  "claude-folder-hooks-open": {
+   "iconPath": "../icons/folder-claude-hooks-open.svg"
+  },
+  "claude-folder-plugins": {
+   "iconPath": "../icons/folder-claude-plugins.svg"
+  },
+  "claude-folder-plugins-open": {
+   "iconPath": "../icons/folder-claude-plugins-open.svg"
+  },
+  "claude-folder-workflows": {
+   "iconPath": "../icons/folder-claude-workflows.svg"
+  },
+  "claude-folder-workflows-open": {
+   "iconPath": "../icons/folder-claude-workflows-open.svg"
+  },
+  "claude-folder-worktrees": {
+   "iconPath": "../icons/folder-claude-worktrees.svg"
+  },
+  "claude-folder-worktrees-open": {
+   "iconPath": "../icons/folder-claude-worktrees-open.svg"
+  },
+  "claude-folder-archive": {
+   "iconPath": "../icons/folder-claude-archive.svg"
+  },
+  "claude-folder-archive-open": {
+   "iconPath": "../icons/folder-claude-archive-open.svg"
+  },
+  "claude-folder-history": {
+   "iconPath": "../icons/folder-claude-history.svg"
+  },
+  "claude-folder-history-open": {
+   "iconPath": "../icons/folder-claude-history-open.svg"
+  },
+  "claude-folder-internals": {
+   "iconPath": "../icons/folder-claude-internals.svg"
+  },
+  "claude-folder-internals-open": {
+   "iconPath": "../icons/folder-claude-internals-open.svg"
+  },
+  "claude-folder-plans": {
+   "iconPath": "../icons/folder-claude-plans.svg"
+  },
+  "claude-folder-plans-open": {
+   "iconPath": "../icons/folder-claude-plans-open.svg"
+  },
+  "claude-folder-custom": {
+   "iconPath": "../icons/folder-claude-custom.svg"
+  },
+  "claude-folder-custom-open": {
+   "iconPath": "../icons/folder-claude-custom-open.svg"
+  },
+  "claude-folder-skill-item": {
+   "iconPath": "../icons/folder-skill-item.svg"
+  },
+  "claude-file": {
+   "iconPath": "../icons/file-claude.svg"
+  },
+  "claude-file-skill": {
+   "iconPath": "../icons/file-skill.svg"
+  },
+  "claude-file-settings": {
+   "iconPath": "../icons/file-claude-settings.svg"
+  },
+  "claude-file-ignore": {
+   "iconPath": "../icons/file-claude-ignore.svg"
+  },
+  "claude-file-mcp": {
+   "iconPath": "../icons/file-mcp.svg"
+  },
+  "claude-fallback-file": {
+   "iconPath": "../icons/file.svg"
+  },
+  "claude-fallback-folder": {
+   "iconPath": "../icons/folder.svg"
+  },
+  "claude-fallback-folder-open": {
+   "iconPath": "../icons/folder-open.svg"
+  }
+ },
+ "folderNames": {
+  ".claude": "claude-folder",
+  ".claude-plugin": "claude-folder-plugins",
+  ".claude/skills": "claude-folder-skills",
+  ".claude/agents": "claude-folder-agents",
+  ".claude/commands": "claude-folder-commands",
+  ".claude/hooks": "claude-folder-hooks",
+  ".claude/plugins": "claude-folder-plugins",
+  ".claude/workflows": "claude-folder-workflows",
+  ".claude/output-styles": "claude-folder-commands",
+  ".claude/worktrees": "claude-folder-worktrees",
+  ".claude/projects": "claude-folder-history",
+  ".claude/sessions": "claude-folder-history",
+  ".claude/session-env": "claude-folder-history",
+  ".claude/shell-snapshots": "claude-folder-history",
+  ".claude/file-history": "claude-folder-history",
+  ".claude/backups": "claude-folder-archive",
+  ".claude/skills-archive": "claude-folder-archive",
+  ".claude/downloads": "claude-folder-archive",
+  ".claude/cache": "claude-folder-archive",
+  ".claude/paste-cache": "claude-folder-archive",
+  ".claude/plans": "claude-folder-plans",
+  ".claude/todos": "claude-folder-plans",
+  ".claude/daemon": "claude-folder-internals",
+  ".claude/ide": "claude-folder-internals",
+  ".claude/chrome": "claude-folder-internals",
+  ".claude/jobs": "claude-folder-internals",
+  ".claude/tasks": "claude-folder-internals",
+  ".claude/telemetry": "claude-folder-internals",
+  ".claude/statsig": "claude-folder-internals"
+ },
+ "folderNamesExpanded": {
+  ".claude": "claude-folder-open",
+  ".claude-plugin": "claude-folder-plugins-open",
+  ".claude/skills": "claude-folder-skills-open",
+  ".claude/agents": "claude-folder-agents-open",
+  ".claude/commands": "claude-folder-commands-open",
+  ".claude/hooks": "claude-folder-hooks-open",
+  ".claude/plugins": "claude-folder-plugins-open",
+  ".claude/workflows": "claude-folder-workflows-open",
+  ".claude/output-styles": "claude-folder-commands-open",
+  ".claude/worktrees": "claude-folder-worktrees-open",
+  ".claude/projects": "claude-folder-history-open",
+  ".claude/sessions": "claude-folder-history-open",
+  ".claude/session-env": "claude-folder-history-open",
+  ".claude/shell-snapshots": "claude-folder-history-open",
+  ".claude/file-history": "claude-folder-history-open",
+  ".claude/backups": "claude-folder-archive-open",
+  ".claude/skills-archive": "claude-folder-archive-open",
+  ".claude/downloads": "claude-folder-archive-open",
+  ".claude/cache": "claude-folder-archive-open",
+  ".claude/paste-cache": "claude-folder-archive-open",
+  ".claude/plans": "claude-folder-plans-open",
+  ".claude/todos": "claude-folder-plans-open",
+  ".claude/daemon": "claude-folder-internals-open",
+  ".claude/ide": "claude-folder-internals-open",
+  ".claude/chrome": "claude-folder-internals-open",
+  ".claude/jobs": "claude-folder-internals-open",
+  ".claude/tasks": "claude-folder-internals-open",
+  ".claude/telemetry": "claude-folder-internals-open",
+  ".claude/statsig": "claude-folder-internals-open"
+ },
+ "fileNames": {
+  "claude.md": "claude-file",
+  "claude.local.md": "claude-file",
+  "agents.md": "claude-file",
+  "skill.md": "claude-file-skill",
+  ".claudeignore": "claude-file-ignore",
+  ".claude.json": "claude-file-settings",
+  ".mcp.json": "claude-file-mcp",
+  ".claude/settings.json": "claude-file-settings",
+  ".claude/settings.local.json": "claude-file-settings"
+ },
+ "file": "claude-fallback-file",
+ "folder": "claude-fallback-folder",
+ "folderExpanded": "claude-fallback-folder-open",
+ "hidesExplorerArrows": false
+}

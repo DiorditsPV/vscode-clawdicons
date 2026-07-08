@@ -1,0 +1,108 @@
+{
+  "name": "clawdicons",
+  "displayName": "ClawdIcons — icons for Claude Code",
+  "description": "An unofficial icon set for Claude Code artifacts (.claude/, skills, agents, CLAUDE.md, .mcp.json, ...), merged on top of your current icon theme, plus path-aware ✻ badges.",
+  "version": "0.8.0",
+  "publisher": "diordits",
+  "license": "MIT",
+  "icon": "icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DiorditsPV/vscode-clawdicons.git"
+  },
+  "bugs": {
+    "url": "https://github.com/DiorditsPV/vscode-clawdicons/issues"
+  },
+  "homepage": "https://github.com/DiorditsPV/vscode-clawdicons#readme",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Themes",
+    "Other"
+  ],
+  "keywords": [
+    "clawdicons",
+    "claude",
+    "claude-code",
+    "icons",
+    "icon-theme"
+  ],
+  "main": "./extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "contributes": {
+    "iconThemes": [
+      {
+        "id": "clawdicons",
+        "label": "ClawdIcons (your theme + Claude)",
+        "path": "./themes/claude-icon-theme.json"
+      }
+    ],
+    "colors": [
+      {
+        "id": "clawdicons.decorationForeground",
+        "description": "Color of the Claude ✻ badge and label tint in the explorer.",
+        "defaults": {
+          "dark": "#D97757",
+          "light": "#C15F3C",
+          "highContrast": "#D97757",
+          "highContrastLight": "#B04A26"
+        }
+      }
+    ],
+    "commands": [
+      {
+        "command": "clawdicons.activate",
+        "title": "ClawdIcons: Enable (merge into current icon theme)"
+      },
+      {
+        "command": "clawdicons.rebuild",
+        "title": "ClawdIcons: Rebuild Merged Icon Theme"
+      },
+      {
+        "command": "clawdicons.selectBaseTheme",
+        "title": "ClawdIcons: Select Base Icon Theme"
+      }
+    ],
+    "configuration": {
+      "title": "ClawdIcons",
+      "properties": {
+        "clawdicons.baseTheme": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null,
+          "description": "Icon theme id to merge Claude icons into (e.g. helium-icon-theme, material-icon-theme, vs-seti). Default: the icon theme that was active when ClawdIcons first ran."
+        },
+        "clawdicons.decorations.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show a ✻ badge and tint on Claude-related files and folders (standard Claude paths only: skills/hooks/settings.json count only as direct children of .claude)."
+        },
+        "clawdicons.skillFolderIcons": {
+          "type": "boolean",
+          "default": true,
+          "description": "Mark installed skill folders (dirs in .claude/skills of the workspace or ~/.claude) with the Clawd mascot icon. Rebuilds on startup; run 'ClawdIcons: Rebuild' after adding skills mid-session."
+        },
+        "clawdicons.customDirIcons": {
+          "type": "boolean",
+          "default": true,
+          "description": "Mark non-standard directories found directly inside .claude/ (personal KBs and the like) with a dark-starburst folder icon."
+        },
+        "clawdicons.extendedFolderIcons": {
+          "type": "boolean",
+          "default": false,
+          "description": "Also give Claude folder icons to bare directory names (skills, agents, commands, hooks, plugins, workflows, output-styles) anywhere they appear, not only as direct children of .claude/. Useful for skill-bank repos."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "test": "node test/build-theme.test.js",
+    "icons": "python3 tools/generate-icons.py && tools/render-marketplace-icon.sh",
+    "package": "npx --yes @vscode/vsce package --allow-missing-repository"
+  }
+}
